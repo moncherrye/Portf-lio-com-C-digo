@@ -1,0 +1,95 @@
+[
+  {
+    "id": "grupo-sp-participacoes",
+    "title": "Grupo SP Participações",
+    "category": "UX/UI · Prototipação Web",
+    "year": "2026",
+    "description": "Redesign do site institucional de uma holding imobiliária, com foco em modernizar a interface e tornar mais clara a jornada de busca de imóveis e contato.",
+    "tags": [
+      "Figma",
+      "UX/UI",
+      "Prototipação"
+    ],
+    "image": "images/grupo-sp/cover.webp",
+    "context": "O Grupo SP Participações é uma holding imobiliária com mais de três décadas de atuação e presença em diversos estados brasileiros. Seu site estava visualmente desatualizado e apresentava uma jornada confusa para visitantes que buscavam imóveis ou desejavam entrar em contato. O desafio da equipe foi modernizar a experiência sem perder a credibilidade construída pela marca ao longo dos anos.",
+    "process": [
+      {
+        "step": "Entendimento do problema",
+        "detail": "Identificamos as necessidades da empresa e os pontos de dificuldade na navegação, especialmente na busca por imóveis e no contato."
+      },
+      {
+        "step": "Pesquisa e validação",
+        "detail": "Realizamos pesquisa e validação para orientar as decisões de interface e de organização das informações."
+      },
+      {
+        "step": "Prototipação",
+        "detail": "Construímos o protótipo no Figma, buscando uma interface atual e uma jornada mais clara, alinhada à identidade da empresa."
+      },
+      {
+        "step": "Acompanhamento e entrega",
+        "detail": "Acompanhamos e refinamos o projeto ao longo de dois meses, até chegar à prototipação final, bem recebida pela empresa."
+      }
+    ],
+    "mockups": [
+      {
+        "src": "images/grupo-sp/interface-01.webp",
+        "alt": "Tela de detalhes do espaço e reserva do Grupo SP Participações"
+      },
+      {
+        "src": "images/grupo-sp/interface-02.webp",
+        "alt": "Listagem de espaços populares do Grupo SP Participações"
+      }
+    ],
+    "learnings": [
+      "A proposta final de prototipação foi bem recebida pela empresa.",
+      "O trabalho envolveu conciliar modernização visual, clareza da navegação e preservação da credibilidade da marca."
+    ]
+  },
+  {
+    "id": "grupo-transagua",
+    "title": "Grupo Transágua",
+    "category": "Desenvolvimento Web · Gestão Operacional",
+    "year": "2026",
+    "description": "Portal de gestão operacional de campo para conectar trabalhadores e administradores, centralizando registros de ponto, metas e informações da operação.",
+    "tags": [
+      "HTML",
+      "CSS",
+      "Back-end",
+      "Gestão operacional"
+    ],
+    "image": "images/transagua/cover.webp",
+    "context": "O Grupo Transágua atua no fornecimento de água potável, inclusive por caminhão-pipa, em soluções de recursos hídricos, saneamento e obras de engenharia ambiental, com presença na região de São Luís e no Ceará. A empresa precisava de um portal de trabalho que conectasse suas equipes de campo e os administradores, respeitando a hierarquia interna. O objetivo era reunir registros de ponto, acompanhamento de metas mensais e informações operacionais para facilitar a gestão, sem gerar ruído ou sobrecarga.",
+    "process": [
+      {
+        "step": "Entendimento do problema",
+        "detail": "Identificamos as necessidades do portal e o fluxo de informações entre trabalhadores e administradores."
+      },
+      {
+        "step": "Pesquisa e validação",
+        "detail": "Pesquisamos e validamos a proposta, considerando a organização das informações e as diferentes necessidades de acesso."
+      },
+      {
+        "step": "Design e desenvolvimento",
+        "detail": "Construímos a interface e implementamos o site com HTML, CSS e estrutura de back-end, voltado à gestão operacional de campo."
+      },
+      {
+        "step": "Acompanhamento e entrega",
+        "detail": "Acompanhamos o progresso do trabalho e refinamos a solução até a entrega de um site com código, bem recebido pela empresa."
+      }
+    ],
+    "mockups": [
+      {
+        "src": "images/transagua/interface-01.webp",
+        "alt": "Tela de RDO diário do portal do Grupo Transágua"
+      },
+      {
+        "src": "images/transagua/interface-02.webp",
+        "alt": "Visão geral com alertas recentes do portal da Transágua"
+      }
+    ],
+    "learnings": [
+      "A equipe entregou um site de gestão operacional de campo com estrutura de front-end e back-end, bem recebido pela empresa.",
+      "O desafio envolveu organizar uma grande quantidade de informações de forma eficiente, considerando as necessidades dos diferentes níveis da hierarquia."
+    ]
+  }
+]
