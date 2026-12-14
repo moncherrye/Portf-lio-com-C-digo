@@ -121,9 +121,6 @@ export default function HomePage({ onNavigate, onOpenProject }: HomePageProps) {
           </div>
 
           <div className="hero-profile" style={{ display: "flex", flexDirection: "column", gap: 0 }}>
-            <div className="hero-portrait" style={{ width: "100%", aspectRatio: "4/5", marginBottom: 24, border: "1px solid var(--border)", borderRadius: 4, overflow: "hidden" }}>
-              <ImageSlot src={profile.photo} alt="Foto pessoal" portrait />
-            </div>
             <p style={{ fontFamily: "'Inter', sans-serif", fontSize: 11, color: "var(--muted)", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: 16 }}>
               Disponível para estágio
             </p>
